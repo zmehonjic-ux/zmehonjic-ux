@@ -12,7 +12,7 @@ I have taught secondary-school mathematics since 2010. My projects bring togethe
 | [STEMezy Lab](https://github.com/zmehonjic-ux/STEMezy-Lab) | A local classroom prototype with targeted feedback, teacher reports and a rubric-based study of 60 AI tutoring replies. [Lean 4 formalization](https://github.com/zmehonjic-ux/STEMezy-Lab/tree/main/formal/lean) |
 | [Math Problem Generator](https://github.com/zmehonjic-ux/math-problem-generator) | Python generation of exact algebra problems and independently tested solutions; Markdown and LaTeX output. |
 | [Fraction Worksheet Generator](https://github.com/zmehonjic-ux/fraction-worksheet-generator) | Reproducible bilingual worksheets with exact fraction arithmetic and printable answer keys. |
-| [Stool Color Check](https://github.com/zmehonjic-ux/stool-color-check) | Experimental browser-based colorimetry, computational geometry and accessibility. Not a medical device. |
+| [Stool Color Check](https://github.com/zmehonjic-ux/stool-color-check) | Experimental browser-based colorimetry, computational geometry and accessibility. [Lean 4 verification of rule logic](https://github.com/zmehonjic-ux/stool-color-check/tree/main/formal/lean). Not a medical device. |
 
 ## Current work
 
